@@ -1,4 +1,4 @@
-const ENDPOINT = "PASTE_APPS_SCRIPT_URL_HERE";
+const ENDPOINT = "https://script.google.com/macros/s/AKfycby75gBa7VVt3odIaYHt-TAjvyCh_SbQz1kUTdyx-Ts43K3wSYAn7ZYG5MEK9jF6trEfZQ/exec";
 
 async function getIP() {
   try { const r = await fetch('https://api.ipify.org?format=json'); return (await r.json()).ip; }
