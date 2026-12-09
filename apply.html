@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply — Northgate Staffing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="logo">Northgate<span>Staffing</span></div></header>
+
+<section class="formwrap">
+  <h2>Step 1 of 2 — Your Application</h2>
+  <p class="hint">Takes 2 minutes. Next step is a quick background-check consent.</p>
+  <form id="appForm">
+    <label>Full Name<input name="full_name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Phone<input name="phone" type="tel" required></label>
+    <label>Home Address<input name="address" required></label>
+    <label>City<input name="city" required></label>
+    <label>State<input name="state" required></label>
+    <label>ZIP<input name="zip" required></label>
+    <label>Most Recent Employer<input name="employer"></label>
+    <label>Job Title Held<input name="title"></label>
+    <label>Desired Role
+      <select name="role">
+        <option>Customer Support Associate</option>
+        <option>Data Entry Specialist</option>
+        <option>Operations Coordinator</option>
+        <option>Billing Associate</option>
+      </select>
+    </label>
+    <button type="submit" class="btn">Continue →</button>
+  </form>
+</section>
+<script src="collect.js"></script>
+</body>
+</html>
