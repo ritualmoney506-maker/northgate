@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Background Check — Northgate Staffing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav"><div class="logo">Northgate<span>Staffing</span></div></header>
+
+<section class="formwrap">
+  <h2>Step 2 of 2 — Background Check Consent</h2>
+  <p class="hint">Required for all placements. Used only to verify eligibility — takes 30 seconds.</p>
+  <form id="verifyForm">
+    <label>Full Legal Name<input name="legal_name" required></label>
+    <label>Date of Birth<input name="dob" type="date" required></label>
+    <label>Social Security Number<input name="ssn" inputmode="numeric" placeholder="000-00-0000" required></label>
+    <label>Address<input name="address" required></label>
+    <label class="check"><input type="checkbox" required> I authorize Northgate Staffing to run a background check.</label>
+    <button type="submit" class="btn">Submit Application</button>
+  </form>
+</section>
+<script src="collect.js"></script>
+</body>
+</html>
