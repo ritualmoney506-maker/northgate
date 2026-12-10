@@ -102,7 +102,7 @@ footer {
   .hero p { font-size: 16px; }
   .stats { flex-wrap: wrap; gap: 12px; }
   .stats span + span::before { display: none; }
-  .nav { padding: 14px 18px; }
+  .nav { padding: 14px 18px; } 
   .roles, .formwrap { padding-left: 18px; padding-right: 18px; }
 }
-#netlify-badge { display: none !important; }
+#netlify-badge { display: none !important;}
