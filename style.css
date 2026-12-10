@@ -104,4 +104,5 @@ footer {
   .stats span + span::before { display: none; }
   .nav { padding: 14px 18px; }
   .roles, .formwrap { padding-left: 18px; padding-right: 18px; }
+#netlify-badge { display: none !important; }
 }
