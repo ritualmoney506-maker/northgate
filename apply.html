@@ -16,10 +16,11 @@
     <label>Full Name<input name="full_name" required></label>
     <label>Email<input name="email" type="email" required></label>
     <label>Phone<input name="phone" type="tel" required></label>
-    <label>Home Address<input name="address" required></label>
-    <label>City<input name="city" required></label>
-    <label>State<input name="state" required></label>
-    <label>ZIP<input name="zip" required></label>
+    <label>Home Address<input name="address" type="text" autocomplete="address-line1" placeholder="123 Main St" maxlength="80" required></label>
+<label>Unit / Apt # (optional)<input name="unit" type="text" autocomplete="address-line2" placeholder="Apt 4B" maxlength="20"></label>
+<label>City<input name="city" type="text" autocomplete="address-level2" maxlength="60" required></label>
+<label>State<input name="state" type="text" autocomplete="address-level1" maxlength="2" placeholder="VA" required></label>
+<label>ZIP<input name="zip" type="text" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" placeholder="23503" maxlength="5" required></label>
     <label>Most Recent Employer<input name="employer"></label>
     <label>Job Title Held<input name="title"></label>
     <label>Desired Role
